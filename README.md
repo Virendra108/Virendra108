@@ -33,6 +33,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Virendra108&custom_title=GitHub%20Contribution%20Activity&bg_color=0d1117&color=58a6ff&line=39d353&point=39d353&area=true&hide_border=true" alt="Virendra's GitHub Contribution Activity" width="100%" />
+  <img src="https://raw.githubusercontent.com/Virendra108/Virendra108/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%" />
 </p>
 
